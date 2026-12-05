@@ -1,0 +1,8 @@
+# Librerie del programma. Prima della release esegui "pip freeze" e fissa le versioni testate (es. pymupdf==x.y.z).
+pymupdf
+pdf2docx
+pillow
+pytesseract
+argostranslate
+# solo per costruire l'eseguibile
+pyinstaller

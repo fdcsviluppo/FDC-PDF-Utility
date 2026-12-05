@@ -1,0 +1,25 @@
+﻿TERMINI E CONDIZIONI D'USO E INFORMATIVA PRIVACY — FDC PDF Utility
+
+1. Natura del software e licenza
+FDC PDF Utility è un'applicazione desktop gratuita di FDC Sviluppo ("lo sviluppatore") per l'elaborazione locale di documenti PDF. È software libero, rilasciato con licenza GNU Affero General Public License v3.0 (AGPL-3.0): puoi usarlo, studiarlo, modificarlo e ridistribuirlo secondo i termini di tale licenza. Il codice sorgente è disponibile su https://github.com/fdcsviluppo/FDC-PDF-Utility. Il programma utilizza componenti di terze parti (tra cui PyMuPDF, pdf2docx, Tesseract OCR, Argos Translate, Pillow) distribuiti con le rispettive licenze, elencate nel file THIRD_PARTY_LICENSES.
+
+2. Responsabilità dell'utente
+L'utente è l'unico responsabile dell'uso del programma e dei file che elabora. L'utente dichiara di avere il diritto di elaborare i documenti (unire, dividere, modificare, convertire, tradurre, riconoscere il testo, proteggere o sbloccare) e si impegna a rispettare il diritto d'autore, la riservatezza e la normativa sulla protezione dei dati personali (incluso il GDPR) relativi ai contenuti dei documenti. È vietato usare il programma per aggirare protezioni di documenti di cui non si ha legittima disponibilità o per qualsiasi scopo illecito. Lo sviluppatore non risponde in alcun modo dell'uso improprio o illecito del programma.
+
+3. Software fornito "così com'è" (as is)
+Il programma è fornito "così com'è" e "come disponibile", senza garanzie di alcun tipo, esplicite o implicite, comprese a titolo esemplificativo le garanzie di commerciabilità, di idoneità a uno scopo particolare, di assenza di errori, di funzionamento continuo e di compatibilità con altri software. I risultati di conversione, OCR e traduzione automatica possono contenere errori: l'utente deve sempre verificarli prima di usarli, soprattutto in ambito legale, medico, fiscale o professionale.
+
+4. Limitazione di responsabilità
+Nei limiti massimi consentiti dalla legge applicabile, lo sviluppatore non è responsabile di alcun danno diretto, indiretto, accidentale o consequenziale derivante dall'uso o dall'impossibilità di usare il programma, inclusi a titolo esemplificativo: perdita, danneggiamento o sovrascrittura di file e dati; blocchi o malfunzionamenti del programma o del computer; interruzioni di attività; mancato guadagno; divulgazione di informazioni. La password con cui si protegge un PDF non è recuperabile: se viene dimenticata o smarrita il documento può diventare inaccessibile. L'utente è tenuto a conservare sempre copie di backup dei file originali. Nulla in questi termini esclude o limita responsabilità che per legge non possano essere escluse o limitate.
+
+5. Privacy e trattamento dei dati
+Tutte le operazioni (unione, rotazione, divisione, compressione, conversione in Word o immagini, protezione o sblocco con password, OCR, numerazione e traduzione locale) avvengono sul computer dell'utente. Il programma non invia automaticamente file o dati personali allo sviluppatore. Un file di log tecnico (fdc.log) viene scritto solo in locale, nella cartella delle impostazioni dell'utente. La connessione a internet serve solo per: installare o aggiornare i componenti necessari (installer), scaricare i modelli linguistici del traduttore, aprire collegamenti esterni su richiesta dell'utente. Per tali download valgono i termini e le informative dei rispettivi fornitori (ad esempio GitHub e Microsoft).
+
+6. Componenti di terze parti
+L'installer può scaricare componenti di terze parti (ad esempio Tesseract OCR e relativi dati linguistici, Microsoft Visual C++ Redistributable, modelli di traduzione open source). Tali componenti sono forniti dai rispettivi autori con le proprie licenze e senza alcuna responsabilità dello sviluppatore.
+
+7. Supporto volontario
+Il programma è gratuito. Le donazioni volontarie sui canali indicati nell'app sono liberalità: non costituiscono corrispettivo e non danno diritto a garanzie, assistenza o funzionalità specifiche.
+
+8. Accettazione
+Usando il programma l'utente dichiara di aver letto e accettato questi termini. Chi non li accetta deve smettere di usare il programma e disinstallarlo.

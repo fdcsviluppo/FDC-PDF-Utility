@@ -1,0 +1,25 @@
+﻿TERMS OF USE AND PRIVACY NOTICE — FDC PDF Utility
+
+1. Nature of the software and license
+FDC PDF Utility is a free desktop application by FDC Sviluppo ("the developer") for local processing of PDF documents. It is free software released under the GNU Affero General Public License v3.0 (AGPL-3.0): you may use, study, modify and redistribute it under the terms of that license. The source code is available at https://github.com/fdcsviluppo/FDC-PDF-Utility. The program uses third-party components (including PyMuPDF, pdf2docx, Tesseract OCR, Argos Translate, Pillow) distributed under their own licenses, listed in the THIRD_PARTY_LICENSES file.
+
+2. User responsibility
+The user is solely responsible for the use of the program and for the files processed with it. The user declares to have the right to process the documents (merge, split, edit, convert, translate, recognize text, protect or unlock) and agrees to comply with copyright, confidentiality and personal-data protection laws (including the GDPR) concerning the content of the documents. The program must not be used to circumvent protections on documents the user is not legitimately entitled to handle, or for any unlawful purpose. The developer is in no way responsible for improper or unlawful use of the program.
+
+3. Software provided "as is"
+The program is provided "as is" and "as available", without warranties of any kind, express or implied, including without limitation warranties of merchantability, fitness for a particular purpose, absence of errors, uninterrupted operation and compatibility with other software. Conversion, OCR and machine-translation results may contain errors: the user must always verify them before use, especially in legal, medical, tax or professional contexts.
+
+4. Limitation of liability
+To the maximum extent permitted by applicable law, the developer shall not be liable for any direct, indirect, incidental or consequential damage arising from the use of, or inability to use, the program, including without limitation: loss, corruption or overwriting of files and data; crashes or malfunctions of the program or of the computer; business interruption; loss of profit; disclosure of information. The password used to protect a PDF cannot be recovered: if it is forgotten or lost, the document may become inaccessible. The user must always keep backup copies of the original files. Nothing in these terms excludes or limits liability that cannot be excluded or limited by law.
+
+5. Privacy and data processing
+All operations (merge, rotate, split, compress, conversion to Word or images, password protection or unlock, OCR, page numbering and local translation) take place on the user's computer. The program does not automatically send files or personal data to the developer. A technical log file (fdc.log) is written locally only, in the user's settings folder. Internet access is used only to: install or update the required components (installer), download the translator's language models, and open external links at the user's request. For those downloads the terms and privacy notices of the respective providers apply (for example GitHub and Microsoft).
+
+6. Third-party components
+The installer may download third-party components (for example Tesseract OCR and its language data, Microsoft Visual C++ Redistributable, open-source translation models). Such components are provided by their authors under their own licenses and without any responsibility of the developer.
+
+7. Voluntary support
+The program is free. Voluntary donations on the channels listed in the app are gifts: they are not a payment for the software and do not entitle the donor to warranties, support or specific features.
+
+8. Acceptance
+By using the program the user declares to have read and accepted these terms. Whoever does not accept them must stop using the program and uninstall it.
